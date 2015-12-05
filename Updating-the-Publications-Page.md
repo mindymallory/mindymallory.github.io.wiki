@@ -27,7 +27,7 @@ permalink: /publications/
 ---
 ```
 
-# To Update pdf of Publications to Include
+# To Update pdf of Publications
 
 To generate pdf: 
 
