@@ -5,8 +5,8 @@
 
 ```
 ---
-layout: page
 title: "Publications"
+output: md_document
 bibliography: mypubs.bib
 csl: year-ajae.txt
 nocite: |
@@ -14,18 +14,8 @@ nocite: |
 ---
 ```
 
-- Knit
+- Knit: Click the 'knit' button in RStudio
 
-```
-library(knitr)
-
-filename = 'publications.Rmd'
-
-# Knit and place in root directory.
-  output = paste0(sub('.Rmd', '.md', filename))
-  knit(paste0("_drafts/",filename))
-
-```
 - Front matter in .md document is missing so open publications.md in the root directory and type the following:
 
 ```
