@@ -1,4 +1,4 @@
-# To update my publications:
+# To update my Publications page on Website:
 
 - Update mypubs.bib with new entry
 - Add the key to the nocite parameter in the YAML header. For example:
@@ -26,3 +26,11 @@ comments: False
 permalink: /publications/
 ---
 ```
+
+# To Update pdf of Publications to Include
+
+To generate pdf: 
+
+- Change YAML "output: pdf_document"
+- Comment out the .md r chunk with file.rename() in it at the bottom
+- Uncomment the .pdf r chunk with file.rename() in it at the bottom
