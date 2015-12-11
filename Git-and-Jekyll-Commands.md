@@ -15,7 +15,8 @@ You edited something in the browser or on a different local machine and want to 
 
 `$ cd "your file directory"`
 
-`$ git pull origin gh-pages`
+`$ git pull origin master`   For mindymallory.github.io
+`$ git pull origin gh-pages` For project pages
 
 ### Jekyll Commands
 You Want to Preview your Site on your Local Machine. In the Windows Command Prompt type:
