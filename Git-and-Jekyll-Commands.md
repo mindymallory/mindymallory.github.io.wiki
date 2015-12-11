@@ -12,14 +12,15 @@ You just edited something on a local machine and want to push it to the reposito
 `$ git push origin gh-pages`  
 
 You edited something in the browser or on a different local machine and want to update local copy. In the git shell type:
+
 `$ cd "your file directory"`
 
-`$ git pull origin gh-pages'
+`$ git pull origin gh-pages`
 
 ### Jekyll Commands
 You Want to Preview your Site on your Local Machine. In the Windows Command Prompt type:
 
-`$ cd "your file directory"`
+`$ cd 'your file directory`
 
 `jekyll serve`
 
