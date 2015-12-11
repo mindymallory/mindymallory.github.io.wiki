@@ -1,4 +1,4 @@
-## Git Workflow Commands 
+### Git Workflow Commands 
 These are common and documented all over the web, but I'm writing my own shorthand here. 
 
 ### You just edited something on a local machine and want to push it to the repository. In the git shell type:
@@ -16,6 +16,7 @@ These are common and documented all over the web, but I'm writing my own shortha
 
 `$ git pull origin gh-pages'
 
+### Jekyll Commands
 ### You Want to Preview your Site on your Local Machine. In the Windows Command Prompt type:
 
 `$ cd "your file directory"`
