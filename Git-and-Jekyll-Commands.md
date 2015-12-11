@@ -20,7 +20,7 @@ You edited something in the browser or on a different local machine and want to 
 ### Jekyll Commands
 You Want to Preview your Site on your Local Machine. In the Windows Command Prompt type:
 
-`$ cd 'your file directory`
+`$ cd 'your file directory'`
 
 `jekyll serve`
 
