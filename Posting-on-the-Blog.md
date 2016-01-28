@@ -1,3 +1,14 @@
-1. Open housekeeping.R
-2. Edit the `filename = 'test2.Rmd'` line to a meaningful name. 
-3. Run the script. It knits the file in _drafts and places the .md document in the _posts directory where Jekyll will see it on the next page-build. 
+1. Open a new file in _source
+2. Save as .rmd and write content
+3. Run `servr::jekyll()` in the R console. 
+
+The website draft will be visible in the RStudio viewer. When happy with content, simply push to github. 
+
++ In the git shell
+    + $ git add --all
+    + $ git commit -m "comment"
+    + $ git push origin gh-pages
+
+Or 
+
++ By 'clicking' in the RStudio git integration
