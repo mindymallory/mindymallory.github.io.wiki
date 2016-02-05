@@ -1,3 +1,5 @@
+Because finding these references on my own page is easier than finding them scattered around the web. 
+
 ### Creating a New Repository
 
 It seems like RStudio and Git have a rocky relationship. That or I don't understand how to properly initialize repositories on my local machine and then push to GitHub. My stable workaround is to always initialize the repository on GitHub.com. Then the repository url can be supplied to RStudio when you start a new project and indicate you will use git with the project. 
