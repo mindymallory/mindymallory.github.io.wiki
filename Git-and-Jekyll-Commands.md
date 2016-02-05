@@ -14,6 +14,9 @@ Steps:
 
 This will pull the contents of the repository from GitHub.com and committing, pushing, and pulling should work like normal. 
 
+**Note: This only works if you are creating a project - not a package. RStudio cannot initialize a new package from a git repository. See [Hadley's](https://github.com/hadley) explaination of initializing a git repository in the shell and then pushing to a GitHub remote repository.  
+
+[Initialize in the Git Shell](http://r-pkgs.had.co.nz/git.html)
 
 ### Git Workflow Commands 
 These are common and documented all over the web, but I'm writing my own shorthand here. 
