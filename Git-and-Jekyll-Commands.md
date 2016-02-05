@@ -1,3 +1,19 @@
+### Creating a New Repository
+
+It seems like RStudio and Git have a rocky relationship. That or I don't understand how to properly initialize repositories on my local machine and then push to GitHub. My stable workaround is to always initialize the repository on GitHub.com. Then the repository url can be supplied to RStudio when you start a new project and indicate you will use git with the project. 
+
+Steps:
+1. Initialize new repository on GitHub
+2. Copy repository url. 
+3. In RStudio, Create New Project
+    + Click Version Control
+    + Choose Git
+    + Paste the repository's GitHub.com url. 
+    + Click Create Project
+
+This will pull the contents of the repository from GitHub.com and committing, pushing, and pulling should work like normal. 
+
+
 ### Git Workflow Commands 
 These are common and documented all over the web, but I'm writing my own shorthand here. 
 
