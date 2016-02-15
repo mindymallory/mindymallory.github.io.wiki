@@ -27,4 +27,4 @@ Now to install the package `BBOToolkit` from [ProfMalloryResearch](https://githu
 
 `install_github("ProfMalloryResearch/BBOToolkit", auth_token = Sys.getenv("GITHUB_PAT")) `
 
-You should have the package loaded on your machine. 
+This loadeds the BBOTools package into your R environment. 
