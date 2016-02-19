@@ -1,4 +1,4 @@
-# To update my Publications page on Website:
+## To update my Publications page on Website:
 
 - Update mypubs.bib with new entry
 - Add the key to the nocite parameter in the YAML header. For example:
@@ -27,7 +27,7 @@ permalink: /publications/
 ---
 ```
 
-# To Update pdf of Publications
+## To Update pdf of Publications
 
 To generate pdf: 
 
