@@ -16,7 +16,7 @@ Steps to save your PAT in a safe place.
 1. Find out what R's 'home' directory is on your machine. 
     + execute `normalizePath("~/")` in the console. The file identified is where you should save a plain text file called .Renvirion
 2. Open .Renviron
-3. Type the following: GITHUB_PAT = "StringofnumbersthatisyourPAT"
+3. Type the following: GITHUB_PAT = StringofnumbersthatisyourPAT
 4. Save .Renviron
 
 Your PAT should be stored in a safe place and accessible from the R console. To check execute the following r code:
